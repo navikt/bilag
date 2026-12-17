@@ -10,5 +10,3 @@ jobs:
       id-token: write
     uses: navikt/dok-workflows/.github/workflows/rebuild-and-release.yml@main
     secrets: inherit
-    with:
-      deploy-to-dev: true
